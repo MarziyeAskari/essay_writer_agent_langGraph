@@ -1,0 +1,9 @@
+.venv
+.env
+.idea
+.venv/
+essay_agent/__pycache__/
+.streamlit/
+.pytest_cache/
+*.pyc
+
